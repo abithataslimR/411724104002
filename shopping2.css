@@ -1,0 +1,87 @@
+body{
+    color:rgb(220, 127, 127);
+    background-color: rgb(237, 230, 219);
+
+}
+h1{
+   color:rgb(93, 9, 9)
+}
+img{
+    height: auto;
+    width: 100%;
+}
+button{
+   color: rgba(50, 16, 4, 0.799);
+   font-size: xx-large;
+   align-self: center;
+}
+
+p{
+    color: rgba(98, 7, 7, 0.866);
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-style: italic;
+    font-size: xx-large;
+}
+nav{
+    display:flex;
+    flex-direction:column;
+    font-size: larger;
+    
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif
+}
+nav a{
+    color:rgb(68, 43, 43);
+}
+#img1{
+    width:200px;
+    height:200px;
+}
+.grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:30px;
+}
+table{
+    border-spacing: 30px;
+}
+
+.productname{
+    margin-bottom: 5px;
+}
+
+.oldprice{
+    text-decoration: line-through;
+    margin: 0;
+    font-size: 20px;
+}
+
+.newprice{
+    margin: 0;
+    font-size: 20px;
+    color: brown;
+}
+.addcart
+{
+    font-size: small;
+}
+.formy
+{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color:rgb(112, 48, 34);
+    font-size: large;
+    border: 2px solid rgb(52, 2, 2);
+    padding: 20px;
+   
+}
+.lbl{
+    color: rgba(98, 7, 7, 0.866);
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-style: italic;
+    font-size: xx-large;
+}/* #h1{
+    margin-bottom: 5px;
+} */
+
+.b{
+    text-align: center;
+}

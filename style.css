@@ -1,0 +1,84 @@
+/* Mobile First */
+
+body {
+    background-color: bisque;
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+button:hover{
+    background-color:blue;
+    color:rgb(201, 16, 158);
+}
+/* Navbar */
+nav {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+nav a {
+    text-decoration: none;
+    color: black;
+    padding: 10px;
+   
+}
+
+/* Desktop Navbar */
+@media (min-width: 768px) {
+    nav {
+        flex-direction: row;
+        gap: 20px;
+    }
+}
+
+/* Image */
+img {
+    width: 20px;
+    height:20px;
+    border-radius: 50px; /* Change to 20px if roll no is odd */
+    display: block;
+
+}
+
+/* Video */
+video {
+    width: 50%;
+    background-color: blue; /* Change according to roll number */
+    padding: 10px;
+    display: block;
+    margin-bottom: 20px;
+}
+
+th, td {
+    padding: 10px;
+}
+
+table {
+    margin-bottom: 20px;
+}
+
+/* Button */
+button {
+    border: none;
+    padding: 12px 20px;
+    background-color: blue; /* Same as video */
+    color: white;
+    cursor: pointer;
+    margin: 20px;
+}
+
+
+
+/* Grid - Desktop First */
+.grid-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr
+
+}
+
+@media (max-width: 768px) {
+    .grid-container {
+        grid-template-columns:1fr 1fr;
+    }
+}
